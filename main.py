@@ -9,7 +9,6 @@ import doctest
 
 #### Fonction secondaire
 
-
 def isprime(p):
     """
     Renvoie True si le nombre entier passé en paramètre est premier,
